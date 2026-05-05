@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APS HOME AUTOMATION | Automação Residencial Premium</title>
+    <style>
+        /* Estilos Gerais */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            line-height: 1.6; 
+            color: #f4f4f4; 
+            background-color: #000000; 
+        }
+
+        /* Cabeçalho */
+        header { 
+            background: #000000; 
+            padding: 3rem 1rem; 
+            text-align: center; 
+            border-bottom: 1px solid #bc9c22;
+        }
+
+        .logo-container img {
+            max-width: 700px;
+            width: 95%;
+            height: auto;
+        }
+
+        .container { 
+            padding: 40px 20px; 
+            max-width: 1100px; 
+            margin: auto; 
+        }
+
+        /* Seção Hero */
+        .hero { text-align: center; padding: 60px 0; }
+        .hero h1 { color: #bc9c22; font-size: 2.8rem; font-weight: 300; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 2px; }
+        .hero p { color: #ccc; font-size: 1.3rem; max-width: 850px; margin: 0 auto 2.5rem; font-weight: 300; }
+        
+        .badge-location {
+            display: inline-block;
+            background: transparent;
+            border: 1px solid #bc9c22;
+            color: #bc9c22;
+            padding: 8px 20px;
+            font-size: 0.85rem;
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Seção de Diferenciais */
+        .features { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+            margin: 40px 0;
+        }
+        .card { 
+            background: #080808; 
+            padding: 40px; 
+            border: 1px solid #1a1a1a;
+            text-align: left;
+            transition: 0.4s;
+        }
+        .card:hover { border-color: #bc9c22; background: #0f0f0f; }
+        .card h3 { color: #bc9c22; margin-bottom: 15px; font-size: 1.4rem; font-weight: 400; }
+        .card p { color: #999; font-size: 1rem; line-height: 1.7; }
+
+        /* O Conceito "Fazer Acontecer" */
+        .delivery-section {
+            background: #050505;
+            padding: 60px 40px;
+            margin: 60px 0;
+            border: 1px solid #1a1a1a;
+            position: relative;
+        }
+        .delivery-section h2 { color: #fff; font-size: 2rem; margin-bottom: 30px; font-weight: 300; }
+        .delivery-section b { color: #bc9c22; }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        @media (max-width: 768px) { .steps { grid-template-columns: 1fr; } }
+
+        /* CTA */
+        .cta-area { text-align: center; padding: 60px 0; }
+        .btn { 
+            background: #bc9c22; 
+            color: #000; 
+            padding: 22px 60px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            transition: 0.4s;
+            display: inline-block;
+            letter-spacing: 2px;
+            font-size: 1rem;
+        }
+        .btn:hover { background: #fff; color: #000; }
+
+        footer { text-align: center; padding: 60px; color: #555; font-size: 0.8rem; border-top: 1px solid #111; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="APS Home Automation">
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <span class="badge-location">Atendimento em BH, Nova Lima e Região</span>
+            <h1>Tecnologia que transforma sua rotina.</h1>
+            <p>Especialistas na venda e configuração de sistemas <b>Intelbras</b>. Entregamos sua casa totalmente automatizada e pronta para usar diretamente pelo seu smartphone.</p>
+        </section>
+
+        <div class="features">
+            <div class="card">
+                <h3>Conforto no Toque</h3>
+                <p>Controle de iluminação, cortinas e eletrônicos. Crie o ambiente perfeito para cada momento do seu dia com apenas um comando.</p>
+            </div>
+            <div class="card">
+                <h3>Acesso sem Chaves</h3>
+                <p>Portões e portas que se abrem por aproximação ou via celular. Segurança inteligente para casas e apartamentos de todos os portes.</p>
+            </div>
+            <div class="card">
+                <h3>Sistemas Intelbras</h3>
+                <p>Trabalhamos com os melhores equipamentos do mercado, garantindo suporte, durabilidade e integração perfeita em toda a sua residência.</p>
+            </div>
+        </div>
+
+        <section class="delivery-section">
+            <h2>Nós fazemos a tecnologia <b>acontecer</b>.</h2>
+            <div class="steps">
+                <div>
+                    <p>Muitas pessoas compram equipamentos de automação e não sabem como instalar ou configurar. Na <b>APS</b>, nós resolvemos o problema de ponta a ponta.</p>
+                    <p>Cuidamos de toda a infraestrutura necessária e realizamos a configuração fina de cada instrumento.</p>
+                </div>
+                <div>
+                    <p><b>O que você recebe:</b></p>
+                    <p>Tudo funcionando no seu celular. Sem manuais complicados, sem fios à mostra e sem estresse. Você só precisa aproveitar o conforto da sua nova casa inteligente.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="cta-area">
+            <a href="https://wa.me/5531999999999" class="btn">SOLICITAR ORÇAMENTO AGORA</a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 APS HOME AUTOMATION. Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
